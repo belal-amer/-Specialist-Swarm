@@ -1,0 +1,9 @@
+Supervisor routed to: Researcher
+Researcher collected requirements and constraints.
+Supervisor routed to: Planner
+Planner created an implementation plan.
+Supervisor routed to: Developer
+Developer produced a Python implementation.
+Supervisor routed to: QA_Engineer
+QA approved:
+Supervisor routed to: FINISH

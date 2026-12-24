@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+  <rect width="900" height="520" fill="#ffffff"/>
+  <style>
+    .box{fill:#eef3ff;stroke:#4f46a5;stroke-width:2;rx:18}
+    .text{font-family:Arial,sans-serif;font-size:18px;fill:#111827;text-anchor:middle}
+    .title{font-family:Arial,sans-serif;font-size:24px;font-weight:bold;fill:#111827;text-anchor:middle}
+    .arrow{stroke:#4f46a5;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4f46a5"/>
+    </marker>
+  </defs>
+  <text x="450" y="36" class="title">LangGraph Specialist Swarm</text>
+  <rect x="375" y="70" width="150" height="55" class="box"/>
+  <text x="450" y="104" class="text">Supervisor / Router</text>
+  <rect x="55" y="180" width="150" height="55" class="box"/>
+  <text x="130" y="214" class="text">Researcher</text>
+  <rect x="255" y="180" width="150" height="55" class="box"/>
+  <text x="330" y="214" class="text">Planner</text>
+  <rect x="495" y="180" width="150" height="55" class="box"/>
+  <text x="570" y="214" class="text">Developer</text>
+  <rect x="695" y="180" width="150" height="55" class="box"/>
+  <text x="770" y="214" class="text">QA / Executor</text>
+  <rect x="375" y="330" width="150" height="55" class="box"/>
+  <text x="450" y="364" class="text">FINISH</text>
+  <rect x="375" y="430" width="150" height="55" class="box"/>
+  <text x="450" y="464" class="text">MemorySaver</text>
+
+  <path d="M450,125 L130,180" class="arrow"/>
+  <path d="M450,125 L330,180" class="arrow"/>
+  <path d="M450,125 L570,180" class="arrow"/>
+  <path d="M450,125 L770,180" class="arrow"/>
+  <path d="M130,235 L450,330" class="arrow"/>
+  <path d="M330,235 L450,330" class="arrow"/>
+  <path d="M570,235 L450,330" class="arrow"/>
+  <path d="M770,235 L450,330" class="arrow"/>
+  <path d="M770,235 C850,280 850,330 525,357" class="arrow"/>
+  <text x="865" y="300" class="text" transform="rotate(90 865,300)">Rejected -> Developer loop</text>
+  <path d="M450,385 L450,430" class="arrow"/>
+</svg>
